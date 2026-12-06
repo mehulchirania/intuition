@@ -31,7 +31,7 @@ export default function AboutPage() {
         }
         intro="inTuition was started by Shubham Shyam to give children a place where tough subjects feel fun, doubts are welcome and every student is seen."
       >
-        <WhatsAppButton message="Hi Shubham sir, I read about inTuition on your website and would like to know more." />
+        <WhatsAppButton hero message="Hi Shubham sir, I read about inTuition on your website and would like to know more." />
       </PageHero>
 
       <SectionTabs

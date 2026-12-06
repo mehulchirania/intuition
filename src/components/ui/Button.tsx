@@ -24,13 +24,15 @@ type Props = {
   variant?: Variant;
   className?: string;
   external?: boolean;
+  /** Marks the page's primary hero WhatsApp button (see useHeroWhatsAppVisible). */
+  hero?: boolean;
 };
 
-export function Button({ href, children, variant = "primary", className, external }: Props) {
+export function Button({ href, children, variant = "primary", className, external, hero }: Props) {
   const cls = clsx(base, styles[variant], className);
   if (external || href.startsWith("http") || href.startsWith("tel:") || href.startsWith("mailto:")) {
     return (
-      <a href={href} className={cls} target={href.startsWith("http") ? "_blank" : undefined} rel="noopener noreferrer">
+      <a href={href} className={cls} data-hero-wa={hero ? "" : undefined} target={href.startsWith("http") ? "_blank" : undefined} rel="noopener noreferrer">
         {children}
       </a>
     );
@@ -47,13 +49,15 @@ export function WhatsAppButton({
   message,
   label = "Chat on WhatsApp",
   className,
+  hero,
 }: {
   message?: string;
   label?: string;
   className?: string;
+  hero?: boolean;
 }) {
   return (
-    <Button href={whatsappLink(message)} variant="whatsapp" className={className} external>
+    <Button href={whatsappLink(message)} variant="whatsapp" className={className} external hero={hero}>
       <WhatsAppIcon />
       {label}
     </Button>

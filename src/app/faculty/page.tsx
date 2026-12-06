@@ -31,7 +31,7 @@ export default function FacultyPage() {
         }
         intro={`${faculty.length} subject specialists with ${combinedExperienceYears}+ years of teaching between them. Our faculty come from IIT Kharagpur, VIT and Mumbai University, and include ex-Allen and ex-Akash teachers.`}
       >
-        <WhatsAppButton message="Hi, I saw your faculty page and would like to know more about your teachers." />
+        <WhatsAppButton hero message="Hi, I saw your faculty page and would like to know more about your teachers." />
       </PageHero>
 
       <SectionTabs

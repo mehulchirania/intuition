@@ -35,6 +35,7 @@ export default function ContactPage() {
               href={whatsappLink("Hi Shubham sir, I'd like to know more about classes at inTuition.")}
               target="_blank"
               rel="noopener noreferrer"
+              data-hero-wa=""
               className="flex min-h-28 items-center gap-5 rounded-[var(--radius-card)] bg-whatsapp p-6 text-ink transition-transform hover:-translate-y-0.5 sm:p-8"
             >
               <span className="inline-flex size-16 shrink-0 items-center justify-center rounded-full bg-ink text-whatsapp">

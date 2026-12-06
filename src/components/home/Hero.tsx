@@ -19,6 +19,7 @@ export function Hero() {
           </p>
           <div className="mt-7 flex flex-col gap-3 sm:flex-row">
             <WhatsAppButton
+              hero
               message="Hi Shubham sir, I found the inTuition website and would like to know about classes for my child."
               className="min-h-14 text-base"
             />

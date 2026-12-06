@@ -9,6 +9,7 @@ import { Logo } from "@/components/ui/Logo";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 import { InstagramIcon } from "@/components/ui/SocialIcons";
 import { nav, site, telLink, whatsappLink } from "@/lib/content";
+import { useHeroWhatsAppVisible } from "./useHeroWhatsApp";
 
 /**
  * Fixed header. Transparent over the dark hero on every page (all pages open on
@@ -18,6 +19,7 @@ export function Header() {
   const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const heroWhatsApp = useHeroWhatsAppVisible();
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
@@ -84,7 +86,14 @@ export function Header() {
           })}
         </nav>
 
-        <div className="hidden items-center gap-2 md:flex">
+        <div
+          aria-hidden={heroWhatsApp || undefined}
+          inert={heroWhatsApp || undefined}
+          className={clsx(
+            "hidden items-center gap-2 transition-opacity duration-300 md:flex",
+            heroWhatsApp && "pointer-events-none opacity-0",
+          )}
+        >
           <a
             href={whatsappLink()}
             target="_blank"

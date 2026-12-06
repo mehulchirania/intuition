@@ -7,7 +7,8 @@ import { Menu, X, Phone } from "lucide-react";
 import clsx from "clsx";
 import { Logo } from "@/components/ui/Logo";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
-import { nav, telLink, whatsappLink } from "@/lib/content";
+import { InstagramIcon } from "@/components/ui/SocialIcons";
+import { nav, site, telLink, whatsappLink } from "@/lib/content";
 
 /**
  * Fixed header. Transparent over the dark hero on every page (all pages open on
@@ -132,6 +133,14 @@ export function Header() {
               </a>
               <a href={telLink} className="inline-flex min-h-14 items-center justify-center gap-2 rounded-full border border-ink/20 text-lg font-semibold text-ink">
                 <Phone className="size-5" /> Call Shubham sir
+              </a>
+              <a
+                href={site.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-12 items-center justify-center gap-2 text-[15px] font-semibold text-ink/80"
+              >
+                <InstagramIcon className="size-5" /> Follow {site.instagramHandle}
               </a>
             </div>
           </nav>

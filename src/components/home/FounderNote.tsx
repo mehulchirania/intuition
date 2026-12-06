@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { Reveal } from "@/components/ui/Reveal";
 import { founder } from "@/lib/content";
+import { LinkedInIcon } from "@/components/ui/SocialIcons";
 
 export function FounderNote() {
   const rest = founder.quote.slice(0, founder.quote.lastIndexOf("At inTuition,")).trim();
@@ -19,6 +20,14 @@ export function FounderNote() {
           </div>
           <p className="mt-4 font-display text-2xl font-medium">{founder.name}</p>
           <p className="text-paper/70">B.Tech Mechanical, VIT · {founder.experienceYears} years teaching · {founder.alsoKnownFor}</p>
+          <a
+            href={founder.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-3 inline-flex min-h-11 items-center gap-2 font-semibold text-paper/85 underline decoration-amber decoration-2 underline-offset-4 hover:text-white"
+          >
+            <LinkedInIcon className="size-4" /> Connect on LinkedIn
+          </a>
         </Reveal>
 
         <Reveal delay={100}>

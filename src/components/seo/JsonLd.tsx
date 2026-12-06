@@ -16,7 +16,8 @@ export function JsonLd() {
       addressLocality: site.city,
       addressCountry: "IN",
     },
-    founder: { "@type": "Person", name: founder.name },
+    sameAs: [site.instagram],
+    founder: { "@type": "Person", name: founder.name, sameAs: [founder.linkedin] },
   };
   return (
     <script

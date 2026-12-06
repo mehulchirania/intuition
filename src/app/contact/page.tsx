@@ -4,9 +4,10 @@ import { PageHero } from "@/components/ui/PageHero";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { Reveal } from "@/components/ui/Reveal";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
+import { InstagramIcon, LinkedInIcon } from "@/components/ui/SocialIcons";
 import { ClassFinder } from "@/components/contact/ClassFinder";
 import { EnquiryForm } from "@/components/contact/EnquiryForm";
-import { site, telLink, whatsappLink } from "@/lib/content";
+import { founder, site, telLink, whatsappLink } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Contact",
@@ -65,6 +66,34 @@ export default function ContactPage() {
                 <span className="block text-muted">Message us and we&apos;ll share where and when the batches meet.</span>
               </span>
             </div>
+          </Reveal>
+          <Reveal delay={200} className="md:col-span-2">
+            <a
+              href={site.instagram}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex min-h-24 items-center gap-4 rounded-[var(--radius-card)] border border-line bg-white p-5 transition-colors hover:border-ink"
+            >
+              <InstagramIcon className="size-7 shrink-0 text-[#c13584]" />
+              <span>
+                <span className="block font-display text-xl font-medium">Follow us on Instagram</span>
+                <span className="block text-muted">{site.instagramHandle}</span>
+              </span>
+            </a>
+          </Reveal>
+          <Reveal delay={240}>
+            <a
+              href={founder.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex min-h-24 items-center gap-4 rounded-[var(--radius-card)] border border-line bg-white p-5 transition-colors hover:border-ink"
+            >
+              <LinkedInIcon className="size-7 shrink-0 text-[#0a66c2]" />
+              <span>
+                <span className="block font-display text-xl font-medium">Shubham on LinkedIn</span>
+                <span className="block text-muted">Connect with the founder</span>
+              </span>
+            </a>
           </Reveal>
         </div>
       </section>

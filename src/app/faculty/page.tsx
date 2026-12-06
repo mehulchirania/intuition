@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { SectionTabs } from "@/components/ui/SectionTabs";
+import { LinkedInIcon } from "@/components/ui/SocialIcons";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
@@ -77,6 +78,14 @@ export default function FacultyPage() {
               &ldquo;We don&rsquo;t just teach subjects; we nurture <span className="mark not-italic">curious minds</span> and foster a love for discovery that lasts a lifetime.&rdquo;
             </blockquote>
             <p className="mt-3 text-[15px] text-muted">{founder.name}</p>
+            <a
+              href={founder.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-6 inline-flex min-h-11 items-center gap-2 rounded-full border border-ink/20 px-5 text-[15px] font-semibold text-ink transition-colors hover:border-ink hover:bg-ink/5"
+            >
+              <LinkedInIcon className="size-4 text-[#0a66c2]" /> Shubham on LinkedIn
+            </a>
           </Reveal>
         </div>
       </section>

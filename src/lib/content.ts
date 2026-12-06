@@ -17,6 +17,8 @@ export const site = {
   // Set once the domain is connected (env NEXT_PUBLIC_SITE_URL overrides).
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://intuition-pied.vercel.app",
   maxBatchSize: 6,
+  instagram: "https://www.instagram.com/intuition_mumbai/",
+  instagramHandle: "@intuition_mumbai",
 } as const;
 
 /** Builds a wa.me link with a prefilled message. */
@@ -38,6 +40,7 @@ export const founder = {
   name: "Shubham Shyam",
   role: "Founder, inTuition",
   alsoKnownFor: "Poet and motivational speaker",
+  linkedin: "https://www.linkedin.com/in/shubham-shyam-11b445118/",
   subject: "Maths",
   qualification: "B.Tech, Mechanical, VIT University",
   experienceYears: 9,

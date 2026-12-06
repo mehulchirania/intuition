@@ -2,7 +2,8 @@ import Link from "next/link";
 import { Phone, MapPin } from "lucide-react";
 import { Logo } from "@/components/ui/Logo";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
-import { nav, programs, site, telLink, whatsappLink } from "@/lib/content";
+import { InstagramIcon, LinkedInIcon } from "@/components/ui/SocialIcons";
+import { founder, nav, programs, site, telLink, whatsappLink } from "@/lib/content";
 
 export function Footer() {
   return (
@@ -13,6 +14,26 @@ export function Footer() {
           <p className="mt-5 max-w-xs text-[15px] leading-relaxed text-paper/65">
             Small-batch tuition for Classes 8 to 12, JEE and NEET. Never more than {site.maxBatchSize} students in a room.
           </p>
+          <div className="mt-5 flex gap-2">
+            <a
+              href={site.instagram}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="inTuition on Instagram"
+              className="inline-flex size-11 items-center justify-center rounded-full border border-white/20 text-paper/80 transition-colors hover:border-white hover:text-white"
+            >
+              <InstagramIcon />
+            </a>
+            <a
+              href={founder.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Shubham Shyam on LinkedIn"
+              className="inline-flex size-11 items-center justify-center rounded-full border border-white/20 text-paper/80 transition-colors hover:border-white hover:text-white"
+            >
+              <LinkedInIcon />
+            </a>
+          </div>
         </div>
         <div>
           <p className="font-hand text-xl text-amber">Explore</p>
@@ -42,6 +63,11 @@ export function Footer() {
             <li>
               <a href={telLink} className="inline-flex items-center gap-2 text-paper/75 hover:text-white">
                 <Phone className="size-4" /> Call {site.phoneDisplay}
+              </a>
+            </li>
+            <li>
+              <a href={site.instagram} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-paper/75 hover:text-white">
+                <InstagramIcon className="size-4" /> {site.instagramHandle}
               </a>
             </li>
             <li className="inline-flex items-center gap-2 text-paper/75">

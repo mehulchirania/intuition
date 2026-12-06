@@ -7,7 +7,7 @@ import { ProgramSection } from "@/components/programs/ProgramSection";
 import { SubjectMatrix } from "@/components/programs/SubjectMatrix";
 import { ClassFinder } from "@/components/contact/ClassFinder";
 import { SectionTabs } from "@/components/ui/SectionTabs";
-import { programs } from "@/lib/content";
+import { programs, site } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Programs",
@@ -17,8 +17,22 @@ export const metadata: Metadata = {
 };
 
 export default function ProgramsPage() {
+  const courses = {
+    "@context": "https://schema.org",
+    "@graph": programs.map((pr) => ({
+      "@type": "Course",
+      name: pr.title,
+      description: pr.summary,
+      url: `${site.url}/programs#${pr.slug}`,
+      provider: { "@type": "EducationalOrganization", name: site.fullName, url: site.url },
+    })),
+  };
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(courses).replace(/</g, "\u003c") }}
+      />
       <PageHero
         note="Find your fit"
         title={

@@ -103,7 +103,7 @@ export default function FacultyPage() {
             intro="Tap a subject to see who teaches it. Message us on WhatsApp from any card."
           />
           <div className="mt-10">
-            <FacultyGrid people={faculty} />
+            <FacultyGrid people={faculty} featured={{ slug: "shubham-shyam", label: "Shubham sir" }} />
           </div>
         </div>
       </section>

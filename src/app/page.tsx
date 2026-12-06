@@ -5,6 +5,7 @@ import { HowWeTeach } from "@/components/home/HowWeTeach";
 import { Programs } from "@/components/home/Programs";
 import { FacultyPreview } from "@/components/home/FacultyPreview";
 import { ParentsSay } from "@/components/home/ParentsSay";
+import { InstagramFollow } from "@/components/home/InstagramFollow";
 import { FindClass } from "@/components/home/FindClass";
 import { FinalCta } from "@/components/home/FinalCta";
 import { site } from "@/lib/content";
@@ -29,6 +30,7 @@ export default function Home() {
       <Programs />
       <FacultyPreview />
       <ParentsSay />
+      <InstagramFollow />
       <FindClass />
       <FinalCta />
     </>

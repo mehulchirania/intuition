@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SectionTabs } from "@/components/ui/SectionTabs";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
@@ -32,8 +33,16 @@ export default function FacultyPage() {
         <WhatsAppButton message="Hi, I saw your faculty page and would like to know more about your teachers." />
       </PageHero>
 
+      <SectionTabs
+        tabs={[
+          { id: "founder", label: "Founder" },
+          { id: "team", label: "All teachers" },
+          { id: "jee-neet", label: "JEE & NEET" },
+        ]}
+      />
+
       {/* Founder */}
-      <section className="bg-paper bg-grid py-20 md:py-28">
+      <section id="founder" className="bg-paper bg-grid py-20 md:py-28">
         <div className="container-x grid items-center gap-10 md:grid-cols-12 md:gap-14">
           <Reveal className="md:col-span-5">
             <div className="relative mx-auto aspect-[4/5] w-full max-w-md overflow-hidden rounded-[var(--radius-card)] border border-line bg-cream">
@@ -91,7 +100,7 @@ export default function FacultyPage() {
       </section>
 
       {/* JEE / NEET */}
-      <section className="bg-paper py-20 md:py-28">
+      <section id="jee-neet" className="bg-paper py-20 md:py-28">
         <div className="container-x">
           <Reveal className="rounded-[var(--radius-card)] bg-navy p-6 text-paper md:p-10">
             <div className="grid items-center gap-8 md:grid-cols-12">

@@ -6,6 +6,7 @@ import { WhatsAppButton } from "@/components/ui/Button";
 import { ProgramSection } from "@/components/programs/ProgramSection";
 import { SubjectMatrix } from "@/components/programs/SubjectMatrix";
 import { ClassFinder } from "@/components/contact/ClassFinder";
+import { SectionTabs } from "@/components/ui/SectionTabs";
 import { programs } from "@/lib/content";
 
 export const metadata: Metadata = {
@@ -38,11 +39,19 @@ export default function ProgramsPage() {
         ))}
       </PageHero>
 
+      <SectionTabs
+        tabs={[
+          ...programs.map((p) => ({ id: p.slug, label: p.title })),
+          { id: "subjects", label: "Subjects" },
+          { id: "find", label: "Find your batch" },
+        ]}
+      />
+
       {programs.map((p, i) => (
         <ProgramSection key={p.slug} program={p} index={i} />
       ))}
 
-      <section className="bg-paper bg-grid py-20 md:py-28">
+      <section id="subjects" className="bg-paper bg-grid py-20 md:py-28">
         <div className="container-x">
           <Reveal>
             <SectionHeader
@@ -57,7 +66,7 @@ export default function ProgramsPage() {
         </div>
       </section>
 
-      <section className="bg-cream py-20 md:py-28">
+      <section id="find" className="bg-cream py-20 md:py-28">
         <div className="container-x">
           <Reveal>
             <SectionHeader

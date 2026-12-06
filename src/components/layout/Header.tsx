@@ -49,7 +49,19 @@ export function Header() {
       )}
     >
       <div className="container-x flex h-[5rem] items-center justify-between gap-6">
-        <Logo light={!solid} className="h-12 w-auto md:h-14" />
+        <Logo
+          light={!solid}
+          className="h-12 w-auto md:h-14"
+          onClick={(e) => {
+            // Always lands on home: closes the menu, and on the home page scrolls back to the top.
+            setOpen(false);
+            if (pathname === "/") {
+              e.preventDefault();
+              window.history.replaceState(null, "", "/");
+              window.scrollTo({ top: 0, behavior: "smooth" });
+            }
+          }}
+        />
 
         <nav aria-label="Main" className="hidden items-center gap-1 md:flex">
           {nav.map((item) => {
@@ -101,11 +113,11 @@ export function Header() {
       {open && (
         <div id="mobile-menu" className="h-[calc(100dvh-5rem)] overflow-y-auto bg-paper md:hidden">
           <nav aria-label="Mobile" className="container-x flex flex-col py-6">
-            <Link href="/" className="border-b border-line py-4 font-display text-3xl text-ink">
+            <Link href="/" onClick={() => setOpen(false)} className="border-b border-line py-4 font-display text-3xl text-ink">
               Home
             </Link>
             {nav.map((item) => (
-              <Link key={item.href} href={item.href} className="border-b border-line py-4 font-display text-3xl text-ink">
+              <Link key={item.href} href={item.href} onClick={() => setOpen(false)} className="border-b border-line py-4 font-display text-3xl text-ink">
                 {item.label}
               </Link>
             ))}

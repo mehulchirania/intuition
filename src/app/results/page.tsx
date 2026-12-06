@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SectionTabs } from "@/components/ui/SectionTabs";
 import { Star } from "lucide-react";
 import type { ReactNode } from "react";
 import { PageHero } from "@/components/ui/PageHero";
@@ -63,8 +64,17 @@ export default function ResultsPage() {
         </ul>
       </PageHero>
 
+      <SectionTabs
+        tabs={[
+          { id: "toppers", label: "Toppers" },
+          { id: "jee-neet", label: "JEE & NEET" },
+          { id: "parents", label: "Parents" },
+          { id: "students", label: "Students" },
+        ]}
+      />
+
       {/* Headliners */}
-      <section className="bg-paper bg-grid py-20 md:py-28">
+      <section id="toppers" className="bg-paper bg-grid py-20 md:py-28">
         <div className="container-x">
           <SectionHeader
             note="Congratulations!"
@@ -83,7 +93,7 @@ export default function ResultsPage() {
       </section>
 
       {/* JEE & NEET */}
-      <section className="bg-cream bg-grid py-20 md:py-28">
+      <section id="jee-neet" className="bg-cream bg-grid py-20 md:py-28">
         <div className="container-x">
           <SectionHeader
             note="Aiming for the big exams"

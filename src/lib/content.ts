@@ -27,6 +27,7 @@ export function whatsappLink(message = "Hi Shubham sir, I'd like to know more ab
 export const telLink = `tel:${site.phoneE164}`;
 
 export const nav = [
+  { label: "About", href: "/about" },
   { label: "Programs", href: "/programs" },
   { label: "Faculty", href: "/faculty" },
   { label: "Results", href: "/results" },

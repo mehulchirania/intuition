@@ -15,7 +15,7 @@ export const site = {
   phoneE164: "+918754865172",
   whatsappNumber: "918754865172",
   // Set once the domain is connected (env NEXT_PUBLIC_SITE_URL overrides).
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://intuition-tuition.vercel.app",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://intuition-pied.vercel.app",
   maxBatchSize: 6,
 } as const;
 

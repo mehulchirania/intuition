@@ -25,7 +25,12 @@ export function Header() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  useEffect(() => setOpen(false), [pathname]);
+  // Close the mobile menu when the route changes (adjust state during render, no effect).
+  const [lastPath, setLastPath] = useState(pathname);
+  if (pathname !== lastPath) {
+    setLastPath(pathname);
+    setOpen(false);
+  }
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
@@ -43,8 +48,8 @@ export function Header() {
         solid ? "bg-paper/95 shadow-[0_1px_0_var(--color-line)] backdrop-blur" : "bg-transparent",
       )}
     >
-      <div className="container-x flex h-[4.5rem] items-center justify-between gap-6">
-        <Logo light={!solid} className="h-10 w-auto md:h-11" />
+      <div className="container-x flex h-[5rem] items-center justify-between gap-6">
+        <Logo light={!solid} className="h-12 w-auto md:h-14" />
 
         <nav aria-label="Main" className="hidden items-center gap-1 md:flex">
           {nav.map((item) => {
@@ -94,7 +99,7 @@ export function Header() {
       </div>
 
       {open && (
-        <div id="mobile-menu" className="h-[calc(100dvh-4.5rem)] overflow-y-auto bg-paper md:hidden">
+        <div id="mobile-menu" className="h-[calc(100dvh-5rem)] overflow-y-auto bg-paper md:hidden">
           <nav aria-label="Mobile" className="container-x flex flex-col py-6">
             <Link href="/" className="border-b border-line py-4 font-display text-3xl text-ink">
               Home

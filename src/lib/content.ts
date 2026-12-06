@@ -296,7 +296,7 @@ export const competitiveResults: Result[] = [
 
 /** "Our headliners for last session". */
 export const headliners = [
-  { name: "Stuti Sarkar", school: "NIS", result: "Maths Grade A", detail: "AS Level", photo: "/images/toppers/stuti-sarkar.jpg" },
+  { name: "Stuti Sarkar", school: "NIS", result: "Grade A", detail: "Maths, AS Level", photo: "/images/toppers/stuti-sarkar.jpg" },
   { name: "Savya Sethi", school: "NIS", result: "Grade A", detail: "IGCSE 10", photo: "/images/toppers/savya-sethi.jpg" },
   { name: "Rishona Hegde", school: "NIS", result: "6 / 7", detail: "IBDP, AI", photo: "/images/toppers/rishona-hegde.jpg" },
   { name: "Shaurya Dey", school: "HFS", result: "49 / 50", detail: "Checkpoint", photo: "/images/toppers/shaurya-dey.jpg" },

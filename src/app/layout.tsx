@@ -5,6 +5,7 @@ import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { ContactDock } from "@/components/layout/ContactDock";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { site } from "@/lib/content";
 
 const fraunces = Fraunces({ variable: "--font-fraunces", subsets: ["latin"], axes: ["opsz", "SOFT"], display: "swap" });
@@ -39,6 +40,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <main id="main" className="flex-1">{children}</main>
         <Footer />
         <ContactDock />
+        <JsonLd />
         <Analytics />
       </body>
     </html>

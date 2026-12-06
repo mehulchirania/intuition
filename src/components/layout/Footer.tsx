@@ -51,9 +51,15 @@ export function Footer() {
         </div>
       </div>
       <div className="container-x mt-14 flex flex-col gap-2 border-t border-white/10 pt-6 text-sm text-paper/45 md:flex-row md:justify-between">
-        <p>© {new Date().getFullYear()} {site.fullName}</p>
+        <p>© <Year /> {site.fullName}</p>
         <p>CBSE · IGCSE · IBDP · AS/A Level · JEE · NEET</p>
       </div>
     </footer>
   );
+}
+
+/** Cached at build time; refreshes on each deploy. */
+async function Year() {
+  "use cache";
+  return new Date().getFullYear();
 }

@@ -43,3 +43,7 @@ next-env.d.ts
 # source catalog (large)
 /assets/*.pdf
 .vercel
+
+.vercel
+.env*
+.playwright-mcp

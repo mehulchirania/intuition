@@ -17,7 +17,7 @@ The logo is a lightbulb: inTuition is about the moment a concept clicks.
 - Textures: `bg-grid` (graph paper on light bands), `bg-grid-dark` (on ink). `mark` utility = highlighter stroke under a key word. Soft amber blurred glow blobs behind dark heroes (`animate-glow`), max one per section.
 - Rhythm: alternate `bg-ink` dark bands with `bg-paper` / `bg-cream`. Content in `container-x`. Generous spacing: sections `py-20 md:py-28`.
 - Cards: `rounded-[var(--radius-card)]`, hairline border `border-line`, white or paper fill, no heavy shadows. Faces are a big part of the story: show real photos large, cropped with `object-cover object-top`.
-- Motion: subtle only. `<Reveal>` (fade-up on scroll, `delay` prop for stagger) and hover transitions. No marquees, carousels that auto-advance, parallax, scroll-jacking or animation libraries.
+- Motion: subtle only. `<Reveal>` (fade-up on scroll, `delay` prop for stagger) and hover transitions. No marquees, auto-advancing carousels (one exception: the home hero photo carousel, which pauses on hover/focus, stops after manual use and under reduced motion), parallax, scroll-jacking or animation libraries.
 - Accessibility: min 44px tap targets, AA contrast, real `<button>`/`<a>`, `alt` text on photos ("Portrait of …"), `prefers-reduced-motion` respected (globals.css handles Reveal).
 - Mobile first: there is a fixed bottom Call/WhatsApp bar on mobile (`ContactDock`), so pages need no extra bottom padding beyond the footer's.
 

@@ -46,13 +46,13 @@ export default function ResultsPage() {
   return (
     <>
       <PageHero
-        note="Proof, not promises"
+        note="Real students, real scores"
         title={
           <>
             Results our students <em className="italic text-amber">earned</em>
           </>
         }
-        intro="Percentiles, grades and marks from students who learned in small batches, with the words of the parents and students themselves."
+        intro="Percentiles, grades and marks, with reviews from parents and students."
       >
         <ul className="flex flex-wrap gap-x-10 gap-y-5">
           {heroStats.map((s) => (
@@ -187,13 +187,13 @@ export default function ResultsPage() {
       </section>
 
       <CtaBand
-        note="Your child could be next"
+        note="Let's talk"
         title={
           <>
             Want results like these? <em className="italic text-amber">Say hello</em>
           </>
         }
-        intro="Message us on WhatsApp with your child's class and board. We will tell you about batches, timings and fees."
+        intro="Message us your child's class and board. We will reply with batches, timings and fees."
         message="Hi, I saw the results on your website and would like to know more about classes for my child."
       />
     </>
